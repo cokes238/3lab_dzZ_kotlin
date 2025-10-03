@@ -44,9 +44,15 @@ fun main() {
 //    val sum = (1..num).sum()
 //    println(sum)
     //7
-    for (i in 1..10) {
-        val kub = Random.nextInt(1, 7)
-        println("Бросок $i: $kub")}
+//    for (i in 1..10) {
+//        val kub = Random.nextInt(1, 7)
+//        println("Бросок $i: $kub")}
+    //8
+    val kazik = List(3) { Random.nextInt(0, 6) }
+    println(kazik)
+    if (kazik.distinct().size == 1) {
+        println("Джекпот!")
+    }
 
 
 
