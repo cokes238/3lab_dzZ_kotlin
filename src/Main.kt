@@ -20,10 +20,21 @@ fun main() {
 //    println()
 
     //4
-    val b = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#\$%^&*"
-    val dlin = Random.nextInt(8, 17)
-    val password = (1..dlin).map { b.random() }.joinToString("")
-    println("Сгенерированный пароль: $password")
+//    val b = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#\$%^&*"
+//    val dlin = Random.nextInt(8, 17)
+//    val password = (1..dlin).map { b.random() }.joinToString("")
+//    println("Сгенерированный пароль: $password")
 
-
+    //5
+    print("Введите ваше имя: ")
+    val name = readln()
+    val answers = mutableListOf<String>()
+    for (i in 1..3) {
+        print("Введите ответ $i: ")
+        answers.add(readln())
+    }
+    val reviews = listOf("Ты крутой!", "Хорошая работа!", "Отличный результат!", "Так держать!")
+    println("Имя: $name")
+    println("Ответы: ${answers.joinToString()}")
+    println("Отзыв: ${reviews.random()}")
 }
