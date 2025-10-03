@@ -26,15 +26,21 @@ fun main() {
 //    println("Сгенерированный пароль: $password")
 
     //5
-    print("Введите ваше имя: ")
-    val name = readln()
-    val answers = mutableListOf<String>()
-    for (i in 1..3) {
-        print("Введите ответ $i: ")
-        answers.add(readln())
-    }
-    val reviews = listOf("Ты крутой!", "Хорошая работа!", "Отличный результат!", "Так держать!")
-    println("Имя: $name")
-    println("Ответы: ${answers.joinToString()}")
-    println("Отзыв: ${reviews.random()}")
+//    print("Введите ваше имя: ")
+//    val name = readln()
+//    val answers = mutableListOf<String>()
+//    for (i in 1..3) {
+//        print("Введите ответ $i: ")
+//        answers.add(readln())
+//    }
+//    val reviews = listOf("Ты крутой!", "Хорошая работа!", "Отличный результат!", "Так держать!")
+//    println("Имя: $name")
+//    println("Ответы: ${answers.joinToString()}")
+//    println("Отзыв: ${reviews.random()}")
+
+    //6
+    print("Введите N: ")
+    val num = readln().toInt()
+    val sum = (1..num).sum()
+    println(sum)
 }
