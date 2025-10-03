@@ -55,17 +55,24 @@ fun main() {
 //    }
 
     //9
-    var goldanenabalike = Random.nextInt(100, 1001)
-    var day = 1
-    while (goldanenabalike > 0) {
-        val minus = Random.nextInt(10, 101)
-        goldanenabalike -= minus
-        if (goldanenabalike < 0) goldanenabalike = 0
-        println("День $day: снято $minus, остаток = $goldanenabalike")
-        day++
+//    var goldanenabalike = Random.nextInt(100, 1001)
+//    var day = 1
+//    while (goldanenabalike > 0) {
+//        val minus = Random.nextInt(10, 101)
+//        goldanenabalike -= minus
+//        if (goldanenabalike < 0) goldanenabalike = 0
+//        println("День $day: снято $minus, остаток = $goldanenabalike")
+//        day++
+//
+//    }
 
+    //10
+    val days = listOf("Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс")
+    val temps = days.map { it to Random.nextInt(-10, 31) }
+    for ((dayName, temp) in temps) {
+        println("$dayName: $temp°C")
     }
-
+    println("Дни с температурой ниже 0: ${temps.filter { it.second < 0 }.map { it.first }}")
 
 
 }
