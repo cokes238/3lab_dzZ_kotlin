@@ -48,10 +48,22 @@ fun main() {
 //        val kub = Random.nextInt(1, 7)
 //        println("Бросок $i: $kub")}
     //8
-    val kazik = List(3) { Random.nextInt(0, 6) }
-    println(kazik)
-    if (kazik.distinct().size == 1) {
-        println("Джекпот!")
+//    val kazik = List(3) { Random.nextInt(0, 6) }
+//    println(kazik)
+//    if (kazik.distinct().size == 1) {
+//        println("Джекпот!")
+//    }
+
+    //9
+    var goldanenabalike = Random.nextInt(100, 1001)
+    var day = 1
+    while (goldanenabalike > 0) {
+        val minus = Random.nextInt(10, 101)
+        goldanenabalike -= minus
+        if (goldanenabalike < 0) goldanenabalike = 0
+        println("День $day: снято $minus, остаток = $goldanenabalike")
+        day++
+
     }
 
 
