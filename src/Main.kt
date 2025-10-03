@@ -39,8 +39,15 @@ fun main() {
 //    println("Отзыв: ${reviews.random()}")
 
     //6
-    print("Введите N: ")
-    val num = readln().toInt()
-    val sum = (1..num).sum()
-    println(sum)
+//    print("Введите N: ")
+//    val num = readln().toInt()
+//    val sum = (1..num).sum()
+//    println(sum)
+    //7
+    for (i in 1..10) {
+        val kub = Random.nextInt(1, 7)
+        println("Бросок $i: $kub")}
+
+
+
 }
